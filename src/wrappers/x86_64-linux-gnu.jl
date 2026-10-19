@@ -11,17 +11,11 @@ using Xorg_libXext_jll
 using Xorg_libXrender_jll
 using Zlib_jll
 JLLWrappers.@generate_wrapper_header("Cairo")
-JLLWrappers.@declare_library_product(libcairo, "libcairo.so.2")
 JLLWrappers.@declare_library_product(libcairo_gobject, "libcairo-gobject.so.2")
 JLLWrappers.@declare_library_product(libcairo_script_interpreter, "libcairo-script-interpreter.so.2")
+JLLWrappers.@declare_library_product(libcairo, "libcairo.so.2")
 function __init__()
     JLLWrappers.@generate_init_header(Glib_jll, Pixman_jll, libpng_jll, Fontconfig_jll, FreeType2_jll, Bzip2_jll, Xorg_libXext_jll, Xorg_libXrender_jll, Zlib_jll)
-    JLLWrappers.@init_library_product(
-        libcairo,
-        "lib/libcairo.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
     JLLWrappers.@init_library_product(
         libcairo_gobject,
         "lib/libcairo-gobject.so",
@@ -31,6 +25,12 @@ function __init__()
     JLLWrappers.@init_library_product(
         libcairo_script_interpreter,
         "lib/libcairo-script-interpreter.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libcairo,
+        "lib/libcairo.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 

@@ -1,160 +1,160 @@
 [[Cairo]]
 arch = "aarch64"
-git-tree-sha1 = "cc27541b389e8cddac0a1b501e1137e3588f434e"
+git-tree-sha1 = "9881e0dd5cd5aeea0063ea491d4c3bb5c7c3154d"
 os = "macos"
 
     [[Cairo.download]]
-    sha256 = "5937ce80dc44f8a8e1e57a37096dccaf4756b7ade8694821789a876567cddb96"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.aarch64-apple-darwin.tar.gz"
+    sha256 = "5066e5f59d3c94ce3713072a90b3e844a30dca6a498f0b8d6f2c5b3cea0d7cdb"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.aarch64-apple-darwin.tar.gz"
 [[Cairo]]
 arch = "aarch64"
-git-tree-sha1 = "67035f66b76ce2f84d2d01d076d955ae25197ca3"
+git-tree-sha1 = "b66a75b498d3507f9487ce22e603a315de9434e9"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "137431dbbe5ae2937cfde9710502532a4709dc2198bf2bff1918f7d2b5f7c958"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.aarch64-linux-gnu.tar.gz"
+    sha256 = "e7b3efef19fff5dab048db71367cf29b5d0e178a0e11028774da1e2a53ff6e19"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.aarch64-linux-gnu.tar.gz"
 [[Cairo]]
 arch = "aarch64"
-git-tree-sha1 = "23c2fda49ec648aceb3a6d8be2bccc000359296d"
+git-tree-sha1 = "61307b525ae59f96afc1f4db837e9c85f1e1ade5"
 libc = "musl"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "e2fd4baf014bd9db8bf3152dc5f81cf57f20c37d758557ca9953555767efa29b"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.aarch64-linux-musl.tar.gz"
+    sha256 = "6a73e7aa0c89021c67a9ac0b16024e7fe7f1787f642043a90296f4f60d1e6e2a"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.aarch64-linux-musl.tar.gz"
 [[Cairo]]
 arch = "aarch64"
-git-tree-sha1 = "fd295800e5a5305d2bb489413b04523662a8322b"
+git-tree-sha1 = "b3efeec0f7f3ab0d1368449c267cfaafd4cf9522"
 os = "freebsd"
 
     [[Cairo.download]]
-    sha256 = "f326024718fd174b9ac49ec6c53d5779ea4da7880db2c7342a17e2347d97744a"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "fbdc65be0442d045ef581a9d90682a69f528a5d1613fc8b595f9bb95b2acf459"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.aarch64-unknown-freebsd.tar.gz"
 [[Cairo]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "d6329c912f5ca33e6f18f435084992529a4c45a8"
+git-tree-sha1 = "4a4f676c79bc563df3806bc7cfde44b4a3aece35"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "c08417eccc678adf5d4793515babc681d408a5a3c98121156cb8c45660611d9f"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "bbdbbb9390f0c81b4788a1a44ac167176f5dab809184a1dfa2dd2ccd55064e43"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.armv6l-linux-gnueabihf.tar.gz"
 [[Cairo]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "20328800434ce2a167c9bf2521dd7b20ba494043"
+git-tree-sha1 = "e6dcabd39b2327a352a81ad7c2efb0edf33e398d"
 libc = "musl"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "e9a67a52f8f3ad71f1d1b9a015795eeafd642eabeb1073a3a2508e79dd268a88"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "633d25af65b26de6ff47b8ecf41296063e2e0a08cd7e7fa8c4649547e9445c86"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.armv6l-linux-musleabihf.tar.gz"
 [[Cairo]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "4786cf8e2606044f836e9b9d0bd6f5a3c0c49ef6"
+git-tree-sha1 = "e8aa580349d12f1175c51dae8e4d1e0c1da278b6"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "c5b61b29a01c196dc6efb5661fd121b38a9f7c2a932ba049e7c1118014fbf794"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "bf1bf09d9e961311268c68406e75d0371769636c98069fd1e249d77f20e58796"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.armv7l-linux-gnueabihf.tar.gz"
 [[Cairo]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "2b975d943d83b7e8f9d9e8827865932c747baf97"
+git-tree-sha1 = "1474cd48d0c17bde3e41e239769caa629d4b7092"
 libc = "musl"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "bc3086a7e9f3b878e6ec7b53813f1e56ce08f72246aa7bc0278238e7b44d6c60"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "e34eb2b7f0a9ec7b803226d1826e33a6f5bc12b4f9cf9e1b28ef7105d0d1337a"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.armv7l-linux-musleabihf.tar.gz"
 [[Cairo]]
 arch = "i686"
-git-tree-sha1 = "d0b602272773805d3c226ad84e9c274bec939fad"
+git-tree-sha1 = "8fbf99aaa0e0c16e53d24d6277db3317d452c6ce"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "0ff92d931f00795f35bc97f7124b9fec710f1c735d1a22e2f20515b4fae9efc6"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.i686-linux-gnu.tar.gz"
+    sha256 = "92ed9e99a0df43c2b12b0f00e7ed1855b8cae7ced506cfadd5013885f3869135"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.i686-linux-gnu.tar.gz"
 [[Cairo]]
 arch = "i686"
-git-tree-sha1 = "552133927fa0a0dd3543b5cb2b84752d22014582"
+git-tree-sha1 = "9f817ee18a0d9752a97f480239d168b5582ffbac"
 libc = "musl"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "389be19bdd659e6d7d098f9c7abaf7450a00a35cae04ecbac2e5e3de286a41d8"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.i686-linux-musl.tar.gz"
+    sha256 = "9eccfaa6f993a7ff42316e7a4c8bb4bcd3dae870bc183dc0d1498c82d190da4b"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.i686-linux-musl.tar.gz"
 [[Cairo]]
 arch = "i686"
-git-tree-sha1 = "803ee7db5da69bb53fc32de4ca512abb3264602d"
+git-tree-sha1 = "3dc9e7dd73d3486f74f62f835d671a651edf3431"
 os = "windows"
 
     [[Cairo.download]]
-    sha256 = "c7c7fb53c740d7e88d6fee0a928851eee7ceda52c5bb12c027bff522a271ee14"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.i686-w64-mingw32.tar.gz"
+    sha256 = "b38f83001deb16a48a58ff08fd9ea29f89b77326511c11a0adc6b3a0e435706b"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.i686-w64-mingw32.tar.gz"
 [[Cairo]]
 arch = "powerpc64le"
-git-tree-sha1 = "3cdcb4dfc64fab8809c82c887902668494a5a863"
+git-tree-sha1 = "0d3803c172802d693107f5dab1034158eb62c4e9"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "8f4fa7f6562830e1fac2ce7b84c79d76db8323915fa7dc3f51d1bee8f236d378"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "f459bacda7d5086488ead1f75e25935e71eb483c8cf89c0d37c4b80403e0e208"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.powerpc64le-linux-gnu.tar.gz"
 [[Cairo]]
 arch = "riscv64"
-git-tree-sha1 = "181b570daf89ed27b3d82ce88a1af2d2e8c6cfc2"
+git-tree-sha1 = "3c26f27442c27085622632fdad91a2a9b81f2532"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "91d7b7c17a8e3e4f91f20a2624fdf7b799c161d843d83a43215103757fe49ebb"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.riscv64-linux-gnu.tar.gz"
+    sha256 = "5f8b207ca18617ab86929ee487c3821a0ff61f97654e65f44985073a6b3e93ff"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.riscv64-linux-gnu.tar.gz"
 [[Cairo]]
 arch = "x86_64"
-git-tree-sha1 = "aa21245129843cb35621da794d729cfc39646d66"
+git-tree-sha1 = "11b3070542fb6f4eb69abb02d7a14b0ba77c6be1"
 os = "macos"
 
     [[Cairo.download]]
-    sha256 = "78a0c3b582f9fb218f1916509e9d838ea57ea7adfb358d83d6ff1fcf7922aa2d"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.x86_64-apple-darwin.tar.gz"
+    sha256 = "41e1a902552e525c573abcecd64298fff619886290f0f6c9c71733bf52f916b3"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.x86_64-apple-darwin.tar.gz"
 [[Cairo]]
 arch = "x86_64"
-git-tree-sha1 = "f83d5b8cf3a02cd86bd1a7959350b1710371fcc3"
+git-tree-sha1 = "c08d85b3764a6cd02c911573806cf4450484a3b0"
 libc = "glibc"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "5508a64654f18fdf0f0ebd34f3e82e2d4acdc03b9c36b55badeee127d6ff3e01"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.x86_64-linux-gnu.tar.gz"
+    sha256 = "94c6ab965f3f65f113d9e458b80721fd372cb4de3be63d6e0e1d5433d2ccaa36"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.x86_64-linux-gnu.tar.gz"
 [[Cairo]]
 arch = "x86_64"
-git-tree-sha1 = "519eaa38665e46794bdcb4649b791e7aabadd94d"
+git-tree-sha1 = "e0ce6278298f4ad9e9a67a67530856b0ed7b34b1"
 libc = "musl"
 os = "linux"
 
     [[Cairo.download]]
-    sha256 = "ef6a81bf22b00e288f2bf7701d5092b6e7fbc40b2f86afa5193295796fc71691"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.x86_64-linux-musl.tar.gz"
+    sha256 = "26b34e12c51a4baff771cf8d29bdeb3eb68994f04f2c4663879f4a40d43c6f62"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.x86_64-linux-musl.tar.gz"
 [[Cairo]]
 arch = "x86_64"
-git-tree-sha1 = "758fee2598508df634144a0167b1034190f6ff41"
+git-tree-sha1 = "40fc6dac163317a554d394722e8fba5743512439"
 os = "freebsd"
 
     [[Cairo.download]]
-    sha256 = "52aadac7173818566610e583385159c960aefbd20c805b314d5a62fc99269db9"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "85c6cf3ff72481c0f208bfc32655a7ffe667074368b78d3fc45a0ef1c96338db"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.x86_64-unknown-freebsd.tar.gz"
 [[Cairo]]
 arch = "x86_64"
-git-tree-sha1 = "41918dbce0fa028cba1e30a3c4e2571483ffbd81"
+git-tree-sha1 = "10b669feb4bf194b98c7f06e9032d8df33c44482"
 os = "windows"
 
     [[Cairo.download]]
-    sha256 = "50d3008283e02a103c4411a50622f429727cf494290bee0a8359535847fc2338"
-    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+0/Cairo.v1.18.8.x86_64-w64-mingw32.tar.gz"
+    sha256 = "d9ac1f2e98474865c0ea939f04516f766012457837a94e294e5e641097592bb7"
+    url = "https://github.com/JuliaBinaryWrappers/Cairo_jll.jl/releases/download/Cairo-v1.18.8+1/Cairo.v1.18.8.x86_64-w64-mingw32.tar.gz"
