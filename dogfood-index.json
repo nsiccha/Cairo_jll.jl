@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "prepared_at": "2026-12-12T21:39:34Z",
+  "line": {
+    "repo": "nsiccha/Cairo_jll.jl",
+    "ref": "dogfood",
+    "sha": "37c9bc74c9c935164913e0f9046e54ead03a6356"
+  },
+  "upstream": {
+    "repo": "JuliaBinaryWrappers/Cairo_jll.jl",
+    "ref": "main",
+    "sha": "c69c0ff9412592d6d0e296d161e9fe7c8df4290a"
+  },
+  "problems": [
+    {
+      "id": "native",
+      "title": "Link Cairo against the rebuilt Glib",
+      "summary": "Cairo must select the Glib build that supports the new gettext and libffi versions. The fork supplies 1.18.9+0 for three platforms. General lists 1.18.8+1.",
+      "role": "fix",
+      "upstream_refs": [],
+      "draft": null,
+      "fix": {
+        "originals": [
+          "37c9bc74c9c935164913e0f9046e54ead03a6356"
+        ],
+        "commits": []
+      },
+      "depends_on": [
+        "nsiccha/Yggdrasil#cairo",
+        "nsiccha/Glib_jll.jl#native"
+      ],
+      "requires": [
+        {
+          "name": "Glib_jll",
+          "repo": "nsiccha/Glib_jll.jl",
+          "sha": "d0af959084498e49cef3e452cfc2c9bafe87adb9",
+          "why": "Matching native dependency for Cairo.",
+          "build": "2.90.3+0"
+        }
+      ],
+      "validation": [
+        {
+          "base": "37c9bc74c9c935164913e0f9046e54ead03a6356",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load Cairo_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "Cairo_jll 1.18.9+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        },
+        {
+          "base": "37c9bc74c9c935164913e0f9046e54ead03a6356",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load Cairo_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "Cairo_jll 1.18.9+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        }
+      ]
+    }
+  ]
+}
