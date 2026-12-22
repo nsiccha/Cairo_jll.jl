@@ -1,11 +1,11 @@
 [[Cairo]]
 arch = "aarch64"
-git-tree-sha1 = "86c771a40774e48cfa384a228a50a13cea73b7a9"
+git-tree-sha1 = "4d39b695e6ad20d82a45454944f692696ca1af84"
 os = "macos"
 
     [[Cairo.download]]
-    sha256 = "cc4db8185628a0da66d858bf4fd80a122d9ae04c03881d239850f536565ddb04"
-    url = "https://github.com/nsiccha/Cairo_jll.jl/releases/download/dogfood-Cairo-v1.18.9/Cairo.v1.18.9.aarch64-apple-darwin.tar.gz"
+    sha256 = "c26145d1f7f42067858467d38ef7aafaf94394f4aa7d60a433721161c8435358"
+    url = "https://github.com/nsiccha/Cairo_jll.jl/releases/download/dogfood-Cairo-v1.18.601/Cairo.v1.18.601.aarch64-apple-darwin.tar.gz"
 [[Cairo]]
 arch = "x86_64"
 git-tree-sha1 = "591dd632772ab2307024576c3793fa35fc70cc6d"
@@ -14,7 +14,7 @@ os = "linux"
 
     [[Cairo.download]]
     sha256 = "1d74f3292900f92e628e041c8d97d3a67e287ad2d2b4e91fd46e023ddf8004d5"
-    url = "https://github.com/nsiccha/Cairo_jll.jl/releases/download/dogfood-Cairo-v1.18.9/Cairo.v1.18.9.x86_64-linux-gnu.tar.gz"
+    url = "https://github.com/nsiccha/Cairo_jll.jl/releases/download/dogfood-Cairo-v1.18.601/Cairo.v1.18.601.x86_64-linux-gnu.tar.gz"
 [[Cairo]]
 arch = "x86_64"
 git-tree-sha1 = "51d96e6c930baff229d14fb15d1d744cc4901ab9"
@@ -22,4 +22,4 @@ os = "windows"
 
     [[Cairo.download]]
     sha256 = "3bcd0635aadc2cc5c01a9efee13031993cfeeb0417f0ed04edc887608c9578a3"
-    url = "https://github.com/nsiccha/Cairo_jll.jl/releases/download/dogfood-Cairo-v1.18.9/Cairo.v1.18.9.x86_64-w64-mingw32.tar.gz"
+    url = "https://github.com/nsiccha/Cairo_jll.jl/releases/download/dogfood-Cairo-v1.18.601/Cairo.v1.18.601.x86_64-w64-mingw32.tar.gz"

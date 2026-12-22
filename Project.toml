@@ -1,4 +1,4 @@
-version = "1.18.9+0"
+version = "1.18.601+0"
 name = "Cairo_jll"
 uuid = "83423d85-b0ee-5818-9007-b63ccbeb887a"
 
@@ -27,5 +27,5 @@ Zlib_jll = "1.2.12"
 Artifacts = "< 0.0.1, 1"
 Pixman_jll = "0.46.4"
 julia = "1.10"
-Glib_jll = "2.90.3"
+Glib_jll = "2.90.301"
 Bzip2_jll = "1.0.9"
