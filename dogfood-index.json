@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "prepared_at": "2026-12-12T21:39:34Z",
+  "prepared_at": "2026-12-26T19:19:45Z",
   "line": {
     "repo": "nsiccha/Cairo_jll.jl",
     "ref": "dogfood",
-    "sha": "37c9bc74c9c935164913e0f9046e54ead03a6356"
+    "sha": "24ea1f3c1a30adf30f192ccdd0ee2938be04f253"
   },
   "upstream": {
     "repo": "JuliaBinaryWrappers/Cairo_jll.jl",
@@ -15,15 +15,17 @@
     {
       "id": "native",
       "title": "Link Cairo against the rebuilt Glib",
-      "summary": "Cairo must select the Glib build that supports the new gettext and libffi versions. The fork supplies 1.18.9+0 for three platforms. General lists 1.18.8+1.",
+      "summary": "Cairo 1.18.6 now requires Glib 2.90.301 to work with GettextRuntime 1 on Windows. The fork supplies 1.18.601+0 for Linux x86_64, Windows x86_64 and macOS arm64.",
       "role": "fix",
       "upstream_refs": [],
       "draft": null,
       "fix": {
         "originals": [
-          "37c9bc74c9c935164913e0f9046e54ead03a6356"
+          "37c9bc74c9c935164913e0f9046e54ead03a6356",
+          "24ea1f3c1a30adf30f192ccdd0ee2938be04f253"
         ],
-        "commits": []
+        "commits": [],
+        "why_together": "The latest generated files replace the previous build. Use the wrapper and its artifact list together."
       },
       "depends_on": [
         "nsiccha/Yggdrasil#cairo",
@@ -33,9 +35,9 @@
         {
           "name": "Glib_jll",
           "repo": "nsiccha/Glib_jll.jl",
-          "sha": "d0af959084498e49cef3e452cfc2c9bafe87adb9",
+          "sha": "269ebebfbbbeff3871a3b6beef69a17763c9e224",
           "why": "Matching native dependency for Cairo.",
-          "build": "2.90.3+0"
+          "build": "2.90.301+0"
         }
       ],
       "validation": [
@@ -60,6 +62,25 @@
           "result": "passed",
           "detail": "Cairo_jll 1.18.9+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
           "julia": "1.10.12"
+        },
+        {
+          "base": "24ea1f3c1a30adf30f192ccdd0ee2938be04f253",
+          "tests": [
+            "Download the listed artifacts and compare digests",
+            "Inspect the libraries in each archive"
+          ],
+          "result": "passed",
+          "detail": "The published archives matched the wrapper SHA-256 values for Linux x86_64, Windows x86_64 and macOS arm64.",
+          "evidence": "https://github.com/nsiccha/Cairo_jll.jl/releases/tag/dogfood-Cairo-v1.18.601"
+        },
+        {
+          "base": "24ea1f3c1a30adf30f192ccdd0ee2938be04f253",
+          "tests": [
+            "Load Makie and CairoMakie in a copy of the AlgebraOfVega gallery environment",
+            "Render a chart with a Greek letter in its title to PNG"
+          ],
+          "result": "passed",
+          "detail": "Makie and CairoMakie loaded with FreeType2_jll 2.15.1 and the pinned graphics libraries on Linux. The PNG signature matched and the rendered title included β."
         }
       ]
     }
